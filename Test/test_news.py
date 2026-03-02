@@ -74,6 +74,7 @@ class Test_news:
 
     @pytest.mark.description("Verify that the Reset button works correctly on the Manage News page")
     def test_reset(self, browserinstance):
+
         self.driver = browserinstance
         self.driver.get(Constants.URL)
         self.driver.maximize_window()
